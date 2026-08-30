@@ -14,7 +14,8 @@ docker compose up -d
 python3 setup.py
 ```
 
-浏览器打开 http://localhost:8096。仅监听本机回环地址，不开放公网或局域网端口。
+浏览器打开 http://127.0.0.1:8097。仅监听本机回环地址，不开放公网或局域网端口。
+宿主机的 8096 端口留给已有 Emby；Jellyfin 容器内部仍使用 8096。
 
 `setup.py` 通过本机 API 创建管理员和媒体库并发起扫描，需要 Python 3。
 账号为 `admin`，随机密码保存在 `data/admin.json`（权限 0600）。首次登录后可自行更改密码。

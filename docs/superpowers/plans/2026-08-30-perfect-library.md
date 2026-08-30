@@ -8,7 +8,7 @@
 
 ## Constraints
 
-- Bind HTTP only to 127.0.0.1:8096.
+- Bind HTTP only to 127.0.0.1:8097; reserve host port 8096 for the existing Emby service.
 - Never commit credentials, media inventories, remote stream URLs, or runtime state.
 - Preserve existing services and media. No GPU transcoding on macOS Docker.
 - GitHub fork requires the user's valid GitHub authentication.

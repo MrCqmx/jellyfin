@@ -8,7 +8,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-BASE = 'http://127.0.0.1:8096'
+BASE = 'http://127.0.0.1:8097'
 DATA = Path(__file__).resolve().parent / 'data'
 CREDENTIALS = DATA / 'admin.json'
 AUTH = 'MediaBrowser Client="PerfectSetup", Device="Local", DeviceId="perfect-setup", Version="1.0"'
